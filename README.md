@@ -1,16 +1,54 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Kleyton Alves
 
-<!--
-**kreytualves/kreytualves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS) na Estácio de Sá  
+📚 Atualmente no 2º período  
+🌍 Rio de Janeiro - RJ  
+📧 Contato: kreytualves@gmail.com  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Sou estudante de tecnologia em início de carreira, com foco em desenvolvimento e aprendizado contínuo.  
+Atualmente estou estudando Python e fundamentos de programação, além de desenvolver projetos para fortalecer minha base prática.
+
+---
+
+## 🧠 Tecnologias e Ferramentas
+
+<p align="left">
+<a href="https://docs.microsoft.com/en-us/cpp/" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C"/>
+</a>
+<a href="https://www.python.org/" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5"/>
+</a>
+<a href="https://www.w3.org/TR/CSS/" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3"/>
+</a>
+<a href="https://www.linux.org" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux"/>
+</a>
+</p>
+
+---
+
+## 📌 Objetivo
+
+Busco uma oportunidade de estágio na área de tecnologia para aplicar meus conhecimentos, evoluir como desenvolvedor e contribuir com projetos reais.
+
+---
+
+## 🌐 Redes Sociais
+
+<p align="left">
+<a href="https://github.com/kreytualves" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
+</a>
+<a href="https://www.linkedin.com/in/kleyton-alves-45359637b" target="_blank">
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
+</a>
+</p>
