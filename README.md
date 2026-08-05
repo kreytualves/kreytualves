@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Kleyton Alves
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS) na Estácio de Sá  
-📚 Atualmente no 2º período  
+📚 Atualmente no 3º período  
 🌍 Rio de Janeiro - RJ  
 📧 Contato: kreytualves@gmail.com  
 
