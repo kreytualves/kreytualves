@@ -9,9 +9,7 @@
 
 ## 🚀 Sobre mim
 
-Sou estudante de tecnologia em início de carreira, com foco em desenvolvimento e aprendizado contínuo.  
-Atualmente estou estudando Python e fundamentos de programação, além de desenvolver projetos para fortalecer minha base prática.
-
+Estudante de Análise e Desenvolvimento de Sistemas, atualmente no 3º período, com foco em desenvolvimento de software e aprendizado contínuo. Tenho conhecimentos em Python, C, HTML, Git e GitHub, além de fundamentos de programação e bancos de dados. Busco uma oportunidade de estágio em T.I. para aplicar meus conhecimentos e evoluir profissionalmente.
 ---
 
 ## 🧠 Tecnologias e Ferramentas
