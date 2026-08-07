@@ -36,7 +36,7 @@ Estudante de Análise e Desenvolvimento de Sistemas, atualmente no 3º período,
 
 ## 📌 Objetivo
 
-Busco uma oportunidade de estágio na área de tecnologia para aplicar meus conhecimentos, evoluir como desenvolvedor e contribuir com projetos reais.
+Busco uma oportunidade de estágio na área de Tecnologia da Informação para aplicar meus conhecimentos em programação, bancos de dados e desenvolvimento de sistemas, adquirindo experiência prática e contribuindo para a equipe.
 
 ---
 
